@@ -1,0 +1,143 @@
+{
+  "name": "MAHAMOUD ABDI ABDILLAHI",
+  "title": "Machine Learning Researcher & MSc Student",
+  "introduction": "Exploring machine learning, computer vision and explainable AI to develop meaningful solutions for real-world problems.",
+  "about": "I am a Machine Learning Engineer and Electrical Technician, currently pursuing an MSc in Electronics and Computer Engineering (ECE). My interests lie at the intersection of artificial intelligence, data science and engineering, with a particular focus on medical imaging, predictive modeling and energy systems.",
+  "about_extra": "My work focuses on developing machine learning and deep learning solutions for medical image analysis, time-series forecasting and energy consumption prediction. I am passionate about research, innovation and transforming complex data into practical solutions.",
+  "degree": "MSc in Electronics and Computer Engineering (ECE)",
+  "university": "",
+  "contact_message": "Interested in AI research, academic collaboration and technical opportunities.",
+  "research": [
+    {
+      "title": "Medical image analysis",
+      "description": "Machine learning approaches to classification and analysis of medical images."
+    },
+    {
+      "title": "Deep learning",
+      "description": "Representation learning, convolutional networks and feature fusion for computer vision."
+    },
+    {
+      "title": "Explainable AI",
+      "description": "Investigating methods to interpret model predictions and understand learned representations."
+    },
+    {
+      "title": "Few-shot learning",
+      "description": "Data-efficient learning and prototypical networks for medical image classification."
+    },
+    {
+      "title": "Predictive modeling and energy systems",
+      "description": "Machine learning for energy consumption and renewable energy forecasting."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Medical image classification",
+      "description": "Exploring deep learning and handcrafted feature representations for medical imaging tasks.",
+      "category": "vision",
+      "tag": "Computer vision",
+      "details": "Feature extraction, model comparison, evaluation metrics and reproducible experiments."
+    },
+    {
+      "title": "Interpretable image classification",
+      "description": "Exploring visual explanation techniques to better understand the decisions of image classifiers.",
+      "category": "vision xai",
+      "tag": "Explainable AI",
+      "details": "Saliency methods, feature attribution and interpretation of model behavior."
+    },
+    {
+      "title": "Solar Energy Prediction Using Machine Learning",
+      "description": "Developed and deployed a machine learning model for solar energy prediction as part of the Frontier Tech Leaders Programme – ML Bootcamp 2 in Djibouti.",
+      "category": "energy ml",
+      "tag": "Renewable energy",
+      "details": "Team members: Mohamed Abdourazak Achour, Moustapha Ali Farah and Aboubaker Mohamed Abdi.",
+      "url": "https://lnkd.in/dMVzjaP5",
+      "programme_url": "https://www.linkedin.com/company/frontier-tech-leaders-programme/"
+    }
+  ],
+  "skills": [
+    "Python",
+    "TensorFlow / Keras",
+    "Computer vision",
+    "Machine learning"
+  ],
+  "publications": [
+    {
+      "title": "Enhanced Fetal Plane Classification in Ultrasound Imaging via Prototypical Networks and Few-Shot Learning",
+      "type": "Research Article",
+      "venue": "Journal of Imaging Informatics in Medicine",
+      "year": "2026",
+      "authors": "Mahamoud Abdi Abdillahi, Mohammed Rashad Baker, Ayşe Doğru, Selim Buyrukoğlu",
+      "doi": "10.1007/s10278-025-01753-7",
+      "url": "https://link.springer.com/article/10.1007/s10278-025-01753-7"
+    },
+    {
+      "title": "Stacked Ensemble Machine Learning Model of Energy Consumption Prediction",
+      "type": "Research Article",
+      "venue": "Alpha Journal of Engineering and Applied Sciences",
+      "year": "2025",
+      "authors": "Mahamoud Abdi Abdillahi, Taha Etem",
+      "url": "https://dergipark.org.tr/en/pub/ajeas/article/1694578"
+    },
+    {
+      "title": "Solar Power Prediction Using Regression-Based ML Models: A Comparative Study",
+      "type": "Conference Paper",
+      "year": "2025",
+      "url": "https://bookcites.com/books/Up-t25sBAtLz9tQ7-AbA/solar-power-pred%C4%B1ct%C4%B1on-us%C4%B1ng-regress%C4%B1on-based-ml-models%3A-a-comparat%C4%B1ve-study"
+    }
+  ],
+  "links": {
+    "GitHub": "https://github.com/MahamoudAbdi18",
+    "Email": "mahamoudabdi18@gmail.com",
+    "LinkedIn": "https://www.linkedin.com/in/mahamoud-abdi-abdillahi",
+    "Google Scholar": "",
+    "CV": "",
+    "ORCID": ""
+  },
+  "photo": "",
+  "site_title": "Mahamoud Abdi Abdillahi’s Portfolio",
+  "experience": [
+    {
+      "title": "Electrical Technician",
+      "company": "Doraleh Multipurpose Port (DMP)",
+      "period": "April 2023 – June 2023",
+      "location": "Djibouti, Djibouti",
+      "description": "Performed preventive and corrective maintenance on RTGs and portal cranes, including equipment troubleshooting and repairs to ensure operational efficiency and safety."
+    },
+    {
+      "title": "Apprentice Electrician",
+      "company": "Djibouti Palace Kempinski",
+      "period": "February 2022",
+      "description": "Assisted with air conditioning maintenance, repairs and central air treatment operations."
+    }
+  ],
+  "certifications": [
+    {
+      "title": "AWS AI Practitioner Challenge",
+      "issuer": "Udacity",
+      "date": "April 2026",
+      "credential_id": "",
+      "url": ""
+    },
+    {
+      "title": "Advanced Learning Algorithms",
+      "issuer": "DeepLearning.AI",
+      "date": "July 2025",
+      "credential_id": "XB6NV1ORTD4P",
+      "url": ""
+    },
+    {
+      "title": "Agile with Atlassian Jira",
+      "issuer": "Atlassian",
+      "date": "July 2025",
+      "credential_id": "AXSQFV6GQF15",
+      "url": "https://www.coursera.org/account/accomplishments/verify/AXSQFV6GQF15"
+    },
+    {
+      "title": "Machine Learning Specialization",
+      "issuer": "DeepLearning.AI",
+      "date": "July 2025",
+      "credential_id": "7NJ57K6Z0D5J",
+      "url": "https://www.coursera.org/account/accomplishments/specialization/7NJ57K6Z0D5J"
+    }
+  ]
+}
